@@ -1,0 +1,13 @@
+<div class="ps-3 m-4">
+<div class="border-start border-4 border-dark">
+<blockquote class="blockquote m-4">
+<p class="mb-0 fst-italic"> You: <%= @userInput %> </p>
+</div>
+</blockquote>
+<div class="border-start border-4 border-dark">
+<blockquote class="blockquote m-4">
+<p class="mb-0 fst-italic"> Couch: <%= @answer %> </p>
+</blockquote>
+</div>
+<%= link_to "Ask Again", ask_path, class: "btn btn-secondary" %>
+</div>
